@@ -1,4 +1,4 @@
-<#
+﻿<#
 #######################################################################
 ##Create a Ban Rule from Hash
 ##Joe Fonti for Broadcom CB Customers
